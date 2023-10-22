@@ -1,5 +1,3 @@
-# Blasphemous 2 Modding API documentation
-
 ## Modules
 
 Every BlasIIMod has its own modules that provide functionality related to a specific purpose
